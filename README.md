@@ -2,7 +2,7 @@
 
 A music player for Windows (beta) that turns every song into a show: lyrics that act out what they sing, clips of the artist, a light around the screen, and a wallpaper that moves with the music.
 
-**[Get LunaPlay for £7.99](https://1sukhh.gumroad.com/l/ixgcqn)**, once, no subscription. Your key comes with it.
+**[Get LunaPlay](https://1sukhh.gumroad.com/l/ixgcqn)**, once, no subscription. Your key comes with it.
 
 This page is where LunaPlay looks for new versions. The installer here is the same one you buy. It asks for your key when it starts.
 
